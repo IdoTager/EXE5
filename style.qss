@@ -1,0 +1,57 @@
+QWidget {
+    background-color: #f1f5f9;
+    font-size: 13px;
+    color: #0f172a;
+}
+
+QLabel#body {
+    border: 2px solid #334155;
+    border-radius: 6px;
+}
+
+QLabel#conductor {
+    background-color: #94a3b8;
+    border: 1px solid #64748b;
+}
+
+QDoubleSpinBox {
+    background-color: white;
+    border: 1px solid #94a3b8;
+    border-radius: 5px;
+    padding: 2px 4px;
+}
+
+QDoubleSpinBox:read-only {
+    background-color: #e2e8f0;
+}
+
+QPushButton {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 12px;
+}
+
+QPushButton:hover   { background-color: #3b82f6; }
+QPushButton:pressed { background-color: #1e3a8a; }
+QPushButton:checked { background-color: #dc2626; }
+
+QSlider::groove:vertical {
+    background: #cbd5e1;
+    width: 6px;
+    border-radius: 3px;
+}
+
+QSlider::handle:vertical {
+    background: #2563eb;
+    height: 14px;
+    margin: 0 -5px;
+    border-radius: 7px;
+}
+
+QLabel#about_title {
+    font-size: 18px;
+    font-weight: bold;
+    color: #1d4ed8;
+}
