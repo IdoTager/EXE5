@@ -1,0 +1,7 @@
+# created automatically
+.venv/
+__pycache__/
+*.pyc
+
+# experiment data exported from the program
+*.csv
